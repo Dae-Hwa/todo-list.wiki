@@ -10,3 +10,4 @@ ex) git checkout -b BE-checkbox (대쉬로 구분하기)
 
 할당자 = Assignee
 
+### 4인 스크럼(오전)
