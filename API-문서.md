@@ -49,9 +49,14 @@ GET /tasks/:type
 **Response**
 ```
 200 : OK
- {
-
- },
+{
+    "id": 1,
+    "title": "title1",
+    "content": "content1",
+    "writer": "writer1",
+    "deleted": false,
+    "previousId": 2
+}
 ```
 
 ### Create a new task
@@ -73,7 +78,7 @@ POST /tasks
 **Response**
 ```
 201 : Created
-1 //id 
+{1} //id 
 ```
 
 ### Get a task
