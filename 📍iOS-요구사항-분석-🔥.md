@@ -2,6 +2,8 @@
 ## 브랜치 명 리스트
 `네이밍` : iOS-[기능명]
 - [iOS](https://github.com/Dae-Hwa/todo-list/tree/iOS)
+   - 이슈 : a,a2,a3 
+   - PR :
 - [iOS-initView](https://github.com/Dae-Hwa/todo-list/tree/iOS-initView)   : 사용자에게 보여질 UI 
 - [iOS-plusAction](https://github.com/Dae-Hwa/todo-list/tree/iOS-plusAction) : 카드를 추가하는 기능
 - `iOS-timeLine`   : 사용자의 활동내역을 보여주는 기능
