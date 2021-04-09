@@ -9,7 +9,7 @@ PUT | /tasks/:id | Update a task
 DELETE | /tasks/:id | Delete a task and its items
 PATCH | /tasks/:id/:targetId | Move a task to target
 
-### 시나리오1
+### List all tasks
 
 **URL**
 ```
@@ -34,7 +34,7 @@ GET /tasks
  },
 ```
 
-### 시나리오2
+### List all tasks by type
 
 **URL**
 ```
@@ -54,7 +54,7 @@ GET /tasks/:type
  },
 ```
 
-### 시나리오3
+### Create a new task
 
 **URL**
 ```
@@ -76,7 +76,7 @@ POST /tasks
 1 //id 
 ```
 
-### 시나리오4
+### Get a task
 
 **URL**
 ```
@@ -105,28 +105,25 @@ GET /tasks/:id
 
 **URL**
 ```
-POST /tasks/:id
+PUT /tasks/:id
 ```
 
 **Request**
 ```
-{}
+{
+    "title": "helloworld",
+    "content":"programming with ESFJ team",
+    "writer": "ESFJ"
+}
 ```
 
 **Response**
 ```
-200 : OK
-{
-    "id": 1,
-    "title": "title1",
-    "content": "content1",
-    "writer": "writer1",
-    "deleted": false,
-    "previousId": 2
-}
+204: No Content
+{}
 ```
 
-### 시나리오6
+### Delete a task and its items
 
 **URL**
 ```
@@ -144,11 +141,11 @@ DELETE /tasks/:id
 {}
 ```
 
-### 시나리오7
+### Move a task to target
 
 **URL**
 ```
-DELETE /tasks/:id/:targetId
+PATCH /tasks/:id/:targetId
 ```
 
 **Request**
