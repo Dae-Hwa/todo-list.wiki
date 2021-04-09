@@ -1,9 +1,9 @@
 
 ## 브랜치 명 리스트
 `네이밍` : iOS-[기능명]
-- `iOS`
-- `iOS-initView`   : 사용자에게 보여질 UI
-- `iOS-plusAction` : 카드를 추가하는 기능
+- [iOS](https://github.com/Dae-Hwa/todo-list/tree/iOS)
+- [iOS-initView](https://github.com/Dae-Hwa/todo-list/tree/iOS-initView)   : 사용자에게 보여질 UI 
+- [iOS-plusAction](https://github.com/Dae-Hwa/todo-list/tree/iOS-plusAction) : 카드를 추가하는 기능
 - `iOS-timeLine`   : 사용자의 활동내역을 보여주는 기능
 - `iOS-editAction` : 카드를 수정하는 기능
 - `iOS-longPress`  : 카드를 0.5sec 이상 눌러 할 수 있는 기능
