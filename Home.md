@@ -2,6 +2,9 @@
 - http://karma-runner.github.io/5.0/dev/git-commit-msg.html 참고
 
 
+## Naming Convention 양식
+- [StyleShare](https://github.com/StyleShare/swift-style-guide#%EC%83%81%EC%88%98) 참고
+
 ## 브랜치 양식
 
 할당자 = Assignee
