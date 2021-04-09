@@ -3,7 +3,7 @@
 
 
 ## Naming Convention 양식
-- [StyleShare](https://github.com/StyleShare/swift-style-guide#%EC%83%81%EC%88%98) 참고
+- Swift - [StyleShare](https://github.com/StyleShare/swift-style-guide#%EC%83%81%EC%88%98) 참고
 
 ## 브랜치 양식
 
