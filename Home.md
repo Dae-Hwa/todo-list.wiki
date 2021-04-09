@@ -12,7 +12,7 @@ ex) git checkout -b BE-checkbox (대쉬로 구분하기)
 
 ### 4인 스크럼(오전)
 
-### [HTTP Status Code](https://httpstatuses.com/)
+### [HTTP Status Code 내용](https://httpstatuses.com/)
 
 
 📍iOS 브랜치 규칙
