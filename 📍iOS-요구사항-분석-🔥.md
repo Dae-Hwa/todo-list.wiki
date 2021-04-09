@@ -1,7 +1,10 @@
 ## 기능 구현
 
 - initView   : 사용자에게 보여질 UI 
-- plusAction : 카드를 추가하는 기능
+- plusAction : 카드를 추가하는 기능    
+    - 이슈 : [Modal 뷰 이슈](https://github.com/Dae-Hwa/todo-list/issues/15)
+    - PR : [plus 버튼 기능 추가](https://github.com/Dae-Hwa/todo-list/pull/14)
+
 - timeLine   : 사용자의 활동내역을 보여주는 기능
 - editAction : 카드를 수정하는 기능
 - longPress  : 카드를 0.5sec 이상 눌러 할 수 있는 기능
