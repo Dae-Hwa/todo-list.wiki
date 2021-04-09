@@ -14,11 +14,10 @@ ex) git checkout -b BE-checkbox (대쉬로 구분하기)
 - ESFJ (main)
   - BE
   - IOS
-
-📍[iOS 브랜치 규칙🔥](https://github.com/Dae-Hwa/todo-list/wiki/iOS-브랜치-규칙🔥)
-
+    - BE/IOS 이후에는 '-'를 구분자로 기능이름 단위로 브랜치 생성
 
 ## 4인 스크럼(오전)
+10시에 줌 회의실 단위로 스크럼을 진행하기때문에 10시 30분부터 소회의실에 모여서 전 날 진행했던 내용에 대해 좀 더 디테일하게 설명하는 형식으로 진행
 
 ## 학습거리
 
