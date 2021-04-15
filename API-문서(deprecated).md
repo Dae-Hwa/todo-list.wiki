@@ -1,11 +1,15 @@
+PostMan Document로 대체되었습니다.
+
+---
+
 # URL
 Method | URL | Feat
 -- | -- | --
 GET | /tasks| List all tasks
-GET | /tasks/:type| List all tasks by type
 POST | /tasks| Create a new task
 GET | /tasks/:id | Get a task
 PUT | /tasks/:id | Update a task
+GET | /tasks/:type| List all tasks by type
 DELETE | /tasks/:id | Delete a task and its items
 PATCH | /tasks/:id/:targetId | Move a task to target
 
